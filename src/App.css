@@ -1,0 +1,15 @@
+.App {
+  text-align: center;
+  font-family: Arial;
+}
+
+input {
+  padding: 8px;
+  width: 200px;
+}
+
+button {
+  padding: 8px 12px;
+  margin-left: 5px;
+  cursor: pointer;
+}
